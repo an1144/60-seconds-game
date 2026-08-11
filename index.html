@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>60 секунд — реакция</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game">
+  <div class="top">
+    <div>
+      <div class="logo">60 СЕКУНД</div>
+      <div class="subtitle">ПРОВЕРЬ СВОЮ РЕАКЦИЮ</div>
+    </div>
+    <div class="stats">
+      <span>СЧЁТ <b id="score">0</b></span>
+      <span>ВРЕМЯ <b id="time">60</b></span>
+    </div>
+  </div>
+
+  <div class="arena" id="arena">
+    <div class="message" id="message">
+      <h1>Готов?</h1>
+      <p>Нажимай на зелёную цель как можно быстрее.</p>
+      <button id="start">НАЧАТЬ ИГРУ</button>
+    </div>
+    <button class="target" id="target" aria-label="Цель"></button>
+  </div>
+
+  <div class="bottom">
+    <span>Лучший результат: <b id="best">0</b></span>
+    <span id="hint">60 секунд. Сколько очков наберёшь?</span>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
